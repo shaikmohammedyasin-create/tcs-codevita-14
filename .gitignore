@@ -1,0 +1,16 @@
+# Python cache & artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Local HTML reports
+*.html
